@@ -27,3 +27,12 @@ groups:
         annotations:
           summary: "High Memory Usage"
           description: "{{ $labels.instance }} memory usage above 85%"
+
+      - alert: HighDiskUsage
+        expr: (1 - (node_filesystem_avail_bytes{mountpoint="/",fstype!~"tmpfs|overlay"} / node_filesystem_size_bytes{mountpoint="/",fstype!~"tmpfs|overlay"})) * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High Disk Usage"
+          description: "{{ $labels.instance }} disk usage above 80%"

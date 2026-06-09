@@ -1,0 +1,24 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  # How alerts are grouped together before sending
+  group_by: ['alertname', 'instance', 'severity']
+  
+  # Wait time before sending the first notification
+  group_wait: 10s
+  
+  # Wait time before sending a new alert added to a group
+  group_interval: 1m
+  
+  # Wait time before re-sending a notification for a firing alert
+  repeat_interval: 1h
+  
+  # Route all alerts to PagerDuty
+  receiver: 'pagerduty-notifications'
+
+receivers:
+  - name: 'pagerduty-notifications'
+    pagerduty_configs:
+      - routing_key: '<YOUR_PAGERDUTY_INTEGRATION_KEY>'
+        send_resolved: true

@@ -13,3 +13,9 @@ scrape_configs:
           - "<app-server-1-ip>:9100"
           - "<app-server-2-ip>:9100"
           - "<app-server-3-ip>:9100"
+
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets:
+            - "localhost:9093"
