@@ -1,4 +1,4 @@
-# AWS Observability & Alerting Platform
+# AWS Monitoring & Alerting Platform
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
@@ -6,7 +6,7 @@
 ![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)
 ![PagerDuty](https://img.shields.io/badge/PagerDuty-06A730?style=for-the-badge&logo=pagerduty&logoColor=white)
 
-A production-inspired, end-to-end observability platform built on AWS. Centralized infrastructure monitoring with automated metrics collection, time-series storage, visualization dashboards, and incident routing — covering multiple Linux servers behind a private network boundary.
+A production-inspired infrastructure monitoring platform built on AWS using Prometheus, Grafana, Alertmanager, and Node Exporter. Centralized infrastructure monitoring with automated metrics collection, time-series storage, visualization dashboards, and incident routing — covering multiple Linux servers behind a private network boundary.
 
 ---
 
@@ -41,7 +41,7 @@ All monitoring tools run on a single private EC2 instance. Public access is gate
 ## Repository Structure
 
 ```
-AWS-Observability-Platform/
+AWS-Monitoring-Platform/
 │
 ├── README.md
 │
@@ -299,4 +299,4 @@ In the AWS Console (or CLI), register the monitoring EC2 instance with all three
 ## Author
 
 **Mohammed Abdul Numan**  
-Full Stack & Cloud Engineer — building hands-on AWS observability systems.
+Full Stack & Cloud Engineer — building hands-on AWS Monitoring systems.
